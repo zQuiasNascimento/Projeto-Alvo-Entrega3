@@ -1,0 +1,20 @@
+/**
+ * PROJETO ALVO - Estilos de Validação
+ * Estilos simples para feedback visual
+ */
+
+/* Mensagens de erro */
+.erro-validacao {
+    display: block;
+    color: red;
+    font-size: 14px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
+
+/* Campos com erro */
+input.erro,
+select.erro,
+textarea.erro {
+    border-color: red !important;
+}
